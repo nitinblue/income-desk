@@ -1,0 +1,413 @@
+
+  Connecting to US market...
+  [broker] TastyTrade connection failed: Failed to authenticate with TastyTrade
++------------------------------------------------------------------+
+|                         WORKFLOW HARNESS                         |
++------------------------------------------------------------------+
+| Market: US                                                       |
+| Broker: None (simulated)                                         |
+| Data:   Simulated (preset)                                       |
+| Tickers (16): AAPL, AMZN, DIA, GLD, GOOGL, IWM + 10 more         |
+| Account: NLV USD 100,000  |  BP USD 75,000                       |
++------------------------------------------------------------------+
+
+  *************************************************
+  ** DATA: SIMULATED — NOT for trading decisions **
+  *************************************************
+
+
+======================================================================
+  STEP 1: MARKET CONTEXT
+======================================================================
+Cookie fetch from fc.yahoo.com failed (ConnectionError), continuing without it
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker '^VIX' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+
+1 Failed download:
+['^VIX']: ConnectionError('Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker '^VIX3M' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+
+1 Failed download:
+['^VIX3M']: ConnectionError('Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'SPY' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$SPY: possibly delisted; no timezone found
+
+1 Failed download:
+['SPY']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'HYG' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$HYG: possibly delisted; no timezone found
+
+1 Failed download:
+['HYG']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'LQD' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$LQD: possibly delisted; no timezone found
+
+1 Failed download:
+['LQD']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'TLT' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$TLT: possibly delisted; no timezone found
+
+1 Failed download:
+['TLT']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'EEM' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$EEM: possibly delisted; no timezone found
+
+1 Failed download:
+['EEM']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'SPY' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$SPY: possibly delisted; no timezone found
+
+1 Failed download:
+['SPY']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'QQQ' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$QQQ: possibly delisted; no timezone found
+
+1 Failed download:
+['QQQ']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'TLT' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$TLT: possibly delisted; no timezone found
+
+1 Failed download:
+['TLT']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'GLD' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$GLD: possibly delisted; no timezone found
+
+1 Failed download:
+['GLD']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'HYG' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$HYG: possibly delisted; no timezone found
+
+1 Failed download:
+['HYG']: possibly delisted; no timezone found
+
+  Environment : risk-on
+  Trading     : ALLOWED
+  Size Factor : 100%
+  Risk Level  : normal (score: 0.00)
+
+  Upcoming Events
+┌────────────┬───────────────────┬──────────┐
+│ Date       │ Event             │ Impact   │
+├────────────┼───────────────────┼──────────┤
+│ 2027-01-01 │ Non-Farm Payrolls │ high     │
+└────────────┴───────────────────┴──────────┘
+
+
+  Environment: risk-on | Black swan: normal | Macro events next 7d: 1
+
+======================================================================
+  STEP 2: SCAN UNIVERSE
+======================================================================
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'AAPL' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$AAPL: possibly delisted; no timezone found
+
+1 Failed download:
+['AAPL']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'AMZN' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$AMZN: possibly delisted; no timezone found
+
+1 Failed download:
+['AMZN']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'DIA' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$DIA: possibly delisted; no timezone found
+
+1 Failed download:
+['DIA']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'GLD' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$GLD: possibly delisted; no timezone found
+
+1 Failed download:
+['GLD']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'GOOGL' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$GOOGL: possibly delisted; no timezone found
+
+1 Failed download:
+['GOOGL']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'IWM' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$IWM: possibly delisted; no timezone found
+
+1 Failed download:
+['IWM']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'META' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$META: possibly delisted; no timezone found
+
+1 Failed download:
+['META']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'MSFT' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$MSFT: possibly delisted; no timezone found
+
+1 Failed download:
+['MSFT']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'NVDA' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$NVDA: possibly delisted; no timezone found
+
+1 Failed download:
+['NVDA']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'QQQ' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$QQQ: possibly delisted; no timezone found
+
+1 Failed download:
+['QQQ']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'SPY' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$SPY: possibly delisted; no timezone found
+
+1 Failed download:
+['SPY']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'TLT' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$TLT: possibly delisted; no timezone found
+
+1 Failed download:
+['TLT']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'TSLA' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$TSLA: possibly delisted; no timezone found
+
+1 Failed download:
+['TSLA']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'XLE' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$XLE: possibly delisted; no timezone found
+
+1 Failed download:
+['XLE']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'XLF' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$XLF: possibly delisted; no timezone found
+
+1 Failed download:
+['XLF']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'XLK' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$XLK: possibly delisted; no timezone found
+
+1 Failed download:
+['XLK']: possibly delisted; no timezone found
+
+  Scanned: 16  |  Passed: 0
+  No candidates passed scan.
+
+======================================================================
+  STEP 3: RANK OPPORTUNITIES
+======================================================================
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'AAPL' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$AAPL: possibly delisted; no timezone found
+
+1 Failed download:
+['AAPL']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'AMZN' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$AMZN: possibly delisted; no timezone found
+
+1 Failed download:
+['AMZN']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'DIA' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$DIA: possibly delisted; no timezone found
+
+1 Failed download:
+['DIA']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'GLD' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$GLD: possibly delisted; no timezone found
+
+1 Failed download:
+['GLD']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'GOOGL' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$GOOGL: possibly delisted; no timezone found
+
+1 Failed download:
+['GOOGL']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'IWM' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$IWM: possibly delisted; no timezone found
+
+1 Failed download:
+['IWM']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'META' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$META: possibly delisted; no timezone found
+
+1 Failed download:
+['META']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'MSFT' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$MSFT: possibly delisted; no timezone found
+
+1 Failed download:
+['MSFT']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'NVDA' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$NVDA: possibly delisted; no timezone found
+
+1 Failed download:
+['NVDA']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'QQQ' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$QQQ: possibly delisted; no timezone found
+
+1 Failed download:
+['QQQ']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'SPY' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$SPY: possibly delisted; no timezone found
+
+1 Failed download:
+['SPY']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'TLT' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$TLT: possibly delisted; no timezone found
+
+1 Failed download:
+['TLT']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'TSLA' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$TSLA: possibly delisted; no timezone found
+
+1 Failed download:
+['TSLA']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'XLE' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$XLE: possibly delisted; no timezone found
+
+1 Failed download:
+['XLE']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'XLF' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$XLF: possibly delisted; no timezone found
+
+1 Failed download:
+['XLF']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'XLK' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$XLK: possibly delisted; no timezone found
+
+1 Failed download:
+['XLK']: possibly delisted; no timezone found
+
+  Tradeable: 0  |  Assessed: 0  |  GO: 0  |  NO GO: 0
+
+  Regime Map
+┌──────────┬──────┬─────────┬──────────────┬─────────────┐
+│ Ticker   │ ID   │ Label   │ Confidence   │ Tradeable   │
+├──────────┼──────┼─────────┼──────────────┼─────────────┤
+│ AAPL     │ R0   │ Unknown │ 0%           │ N           │
+├──────────┼──────┼─────────┼──────────────┼─────────────┤
+│ AMZN     │ R0   │ Unknown │ 0%           │ N           │
+├──────────┼──────┼─────────┼──────────────┼─────────────┤
+│ DIA      │ R0   │ Unknown │ 0%           │ N           │
+├──────────┼──────┼─────────┼──────────────┼─────────────┤
+│ GLD      │ R0   │ Unknown │ 0%           │ N           │
+├──────────┼──────┼─────────┼──────────────┼─────────────┤
+│ GOOGL    │ R0   │ Unknown │ 0%           │ N           │
+├──────────┼──────┼─────────┼──────────────┼─────────────┤
+│ IWM      │ R0   │ Unknown │ 0%           │ N           │
+├──────────┼──────┼─────────┼──────────────┼─────────────┤
+│ META     │ R0   │ Unknown │ 0%           │ N           │
+├──────────┼──────┼─────────┼──────────────┼─────────────┤
+│ MSFT     │ R0   │ Unknown │ 0%           │ N           │
+├──────────┼──────┼─────────┼──────────────┼─────────────┤
+│ NVDA     │ R0   │ Unknown │ 0%           │ N           │
+├──────────┼──────┼─────────┼──────────────┼─────────────┤
+│ QQQ      │ R0   │ Unknown │ 0%           │ N           │
+├──────────┼──────┼─────────┼──────────────┼─────────────┤
+│ SPY      │ R0   │ Unknown │ 0%           │ N           │
+├──────────┼──────┼─────────┼──────────────┼─────────────┤
+│ TLT      │ R0   │ Unknown │ 0%           │ N           │
+├──────────┼──────┼─────────┼──────────────┼─────────────┤
+│ TSLA     │ R0   │ Unknown │ 0%           │ N           │
+├──────────┼──────┼─────────┼──────────────┼─────────────┤
+│ XLE      │ R0   │ Unknown │ 0%           │ N           │
+├──────────┼──────┼─────────┼──────────────┼─────────────┤
+│ XLF      │ R0   │ Unknown │ 0%           │ N           │
+├──────────┼──────┼─────────┼──────────────┼─────────────┤
+│ XLK      │ R0   │ Unknown │ 0%           │ N           │
+└──────────┴──────┴─────────┴──────────────┴─────────────┘
+
+
+  No actionable trades found.
+
+======================================================================
+  STEP 4: MONITOR POSITIONS
+======================================================================
+
+  Could not fetch positions from broker: 'SimulatedAccount' object has no attribute 'get_positions'
+
+  No broker positions — using demo positions.
+
+  No open positions found.
+
+  ======================================================================
+  Done.
+  ======================================================================
+
