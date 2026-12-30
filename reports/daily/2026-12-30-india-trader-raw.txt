@@ -1,0 +1,479 @@
+
+  Connecting to India market...
+  [broker] Dhan connection failed: Dhan credentials required. Set DHAN_CLIENT_ID + DHAN_TOKEN or add to ~/.income_desk/broker.yaml under 'dhan:' key.
++------------------------------------------------------------------+
+|                         WORKFLOW HARNESS                         |
++------------------------------------------------------------------+
+| Market: India                                                    |
+| Broker: None (simulated)                                         |
+| Data:   Simulated (preset)                                       |
+| Tickers (21): AXISBANK, BAJFINANCE, BANKNIFTY, BHARTIARTL, FINNIFTY, HDFCBANK + 15 more |
+| Account: NLV INR 5,000,000  |  BP INR 3,500,000                  |
++------------------------------------------------------------------+
+
+  *************************************************
+  ** DATA: SIMULATED — NOT for trading decisions **
+  *************************************************
+
+
+======================================================================
+  STEP 1: MARKET CONTEXT
+======================================================================
+Cookie fetch from fc.yahoo.com failed (ConnectionError), continuing without it
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker '^VIX' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+
+1 Failed download:
+['^VIX']: ConnectionError('Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker '^VIX3M' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+
+1 Failed download:
+['^VIX3M']: ConnectionError('Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'SPY' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$SPY: possibly delisted; no timezone found
+
+1 Failed download:
+['SPY']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'HYG' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$HYG: possibly delisted; no timezone found
+
+1 Failed download:
+['HYG']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'LQD' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$LQD: possibly delisted; no timezone found
+
+1 Failed download:
+['LQD']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'TLT' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$TLT: possibly delisted; no timezone found
+
+1 Failed download:
+['TLT']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'EEM' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$EEM: possibly delisted; no timezone found
+
+1 Failed download:
+['EEM']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker '^NSEI' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$^NSEI: possibly delisted; no timezone found
+
+1 Failed download:
+['^NSEI']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker '^NSEBANK' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$^NSEBANK: possibly delisted; no timezone found
+
+1 Failed download:
+['^NSEBANK']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'GOLDBEES.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$GOLDBEES.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['GOLDBEES.NS']: possibly delisted; no timezone found
+
+  Environment : risk-on
+  Trading     : ALLOWED
+  Size Factor : 100%
+  Risk Level  : normal (score: 0.00)
+
+  Upcoming Events
+┌────────────┬───────────────────┬──────────┐
+│ Date       │ Event             │ Impact   │
+├────────────┼───────────────────┼──────────┤
+│ 2027-01-01 │ Non-Farm Payrolls │ high     │
+└────────────┴───────────────────┴──────────┘
+
+
+  Environment: risk-on | Black swan: normal | Macro events next 7d: 1
+
+======================================================================
+  STEP 2: SCAN UNIVERSE
+======================================================================
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'AXISBANK.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$AXISBANK.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['AXISBANK.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'BAJFINANCE.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$BAJFINANCE.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['BAJFINANCE.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker '^NSEBANK' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$^NSEBANK: possibly delisted; no timezone found
+
+1 Failed download:
+['^NSEBANK']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'BHARTIARTL.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$BHARTIARTL.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['BHARTIARTL.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'NIFTY_FIN_SERVICE.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$NIFTY_FIN_SERVICE.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['NIFTY_FIN_SERVICE.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'HDFCBANK.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$HDFCBANK.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['HDFCBANK.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'HINDUNILVR.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$HINDUNILVR.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['HINDUNILVR.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'ICICIBANK.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$ICICIBANK.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['ICICIBANK.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'INFY.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$INFY.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['INFY.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'ITC.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$ITC.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['ITC.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'KOTAKBANK.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$KOTAKBANK.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['KOTAKBANK.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'LT.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$LT.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['LT.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'MARUTI.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$MARUTI.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['MARUTI.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker '^NSEI' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$^NSEI: possibly delisted; no timezone found
+
+1 Failed download:
+['^NSEI']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'RELIANCE.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$RELIANCE.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['RELIANCE.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'SBIN.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$SBIN.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['SBIN.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker '^BSESN' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$^BSESN: possibly delisted; no timezone found
+
+1 Failed download:
+['^BSESN']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'SUNPHARMA.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$SUNPHARMA.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['SUNPHARMA.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'TCS.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$TCS.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['TCS.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'TITAN.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$TITAN.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['TITAN.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'WIPRO.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$WIPRO.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['WIPRO.NS']: possibly delisted; no timezone found
+
+  Scanned: 21  |  Passed: 0
+  No candidates passed scan.
+
+======================================================================
+  STEP 3: RANK OPPORTUNITIES
+======================================================================
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'AXISBANK.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$AXISBANK.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['AXISBANK.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'BAJFINANCE.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$BAJFINANCE.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['BAJFINANCE.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker '^NSEBANK' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$^NSEBANK: possibly delisted; no timezone found
+
+1 Failed download:
+['^NSEBANK']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'BHARTIARTL.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$BHARTIARTL.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['BHARTIARTL.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'NIFTY_FIN_SERVICE.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$NIFTY_FIN_SERVICE.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['NIFTY_FIN_SERVICE.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'HDFCBANK.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$HDFCBANK.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['HDFCBANK.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'HINDUNILVR.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$HINDUNILVR.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['HINDUNILVR.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'ICICIBANK.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$ICICIBANK.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['ICICIBANK.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'INFY.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$INFY.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['INFY.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'ITC.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$ITC.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['ITC.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'KOTAKBANK.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$KOTAKBANK.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['KOTAKBANK.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'LT.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$LT.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['LT.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'MARUTI.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$MARUTI.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['MARUTI.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker '^NSEI' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$^NSEI: possibly delisted; no timezone found
+
+1 Failed download:
+['^NSEI']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'RELIANCE.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$RELIANCE.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['RELIANCE.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'SBIN.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$SBIN.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['SBIN.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker '^BSESN' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$^BSESN: possibly delisted; no timezone found
+
+1 Failed download:
+['^BSESN']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'SUNPHARMA.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$SUNPHARMA.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['SUNPHARMA.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'TCS.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$TCS.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['TCS.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'TITAN.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$TITAN.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['TITAN.NS']: possibly delisted; no timezone found
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Failed to get ticker 'WIPRO.NS' reason: Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+$WIPRO.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['WIPRO.NS']: possibly delisted; no timezone found
+
+  Tradeable: 0  |  Assessed: 0  |  GO: 0  |  NO GO: 0
+
+  Regime Map
+┌────────────┬──────┬─────────┬──────────────┬─────────────┐
+│ Ticker     │ ID   │ Label   │ Confidence   │ Tradeable   │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ AXISBANK   │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ BAJFINANCE │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ BANKNIFTY  │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ BHARTIARTL │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ FINNIFTY   │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ HDFCBANK   │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ HINDUNILVR │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ ICICIBANK  │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ INFY       │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ ITC        │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ KOTAKBANK  │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ LT         │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ MARUTI     │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ NIFTY      │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ RELIANCE   │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ SBIN       │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ SENSEX     │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ SUNPHARMA  │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ TCS        │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ TITAN      │ R0   │ Unknown │ 0%           │ N           │
+├────────────┼──────┼─────────┼──────────────┼─────────────┤
+│ WIPRO      │ R0   │ Unknown │ 0%           │ N           │
+└────────────┴──────┴─────────┴──────────────┴─────────────┘
+
+
+  No actionable trades found.
+
+======================================================================
+  STEP 4: MONITOR POSITIONS
+======================================================================
+
+  Could not fetch positions from broker: 'SimulatedAccount' object has no attribute 'get_positions'
+
+  No broker positions — using demo positions.
+
+  No open positions found.
+
+  ======================================================================
+  Done.
+  ======================================================================
+
